@@ -1,6 +1,6 @@
 # Raspberry Pi to Arduino | I²C LED prototype
 
-SIT210 Task 8.1D · Python SMBus · Arduino Wire
+Python SMBus · Arduino Wire
 
 The Raspberry Pi sends a one-byte command to a microcontroller at I²C address `0x08`. The receiver handles incoming bytes using a Wire callback.
 
